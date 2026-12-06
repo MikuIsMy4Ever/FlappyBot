@@ -1,0 +1,3 @@
+<resources>
+    <string name="accessibility_description">Разрешение нужно только для отправки касаний по экрану по команде FlappyBot.</string>
+</resources>
